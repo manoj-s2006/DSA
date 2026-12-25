@@ -140,6 +140,7 @@ regular
 | [0060-permutation-sequence](https://github.com/manoj-s2006/DSA/tree/master/0060-permutation-sequence) |
 | [0172-factorial-trailing-zeroes](https://github.com/manoj-s2006/DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/manoj-s2006/DSA/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/manoj-s2006/DSA/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/manoj-s2006/DSA/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/manoj-s2006/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/manoj-s2006/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -543,6 +544,7 @@ regular
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/manoj-s2006/DSA/tree/master/0319-bulb-switcher) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/manoj-s2006/DSA/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Memoization
 |  |
