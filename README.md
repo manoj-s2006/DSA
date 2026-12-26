@@ -126,6 +126,7 @@ regular
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/manoj-s2006/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3838-weighted-word-mapping](https://github.com/manoj-s2006/DSA/tree/master/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/manoj-s2006/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-s2006/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/manoj-s2006/DSA/tree/master/3886-sum-of-sortable-integers) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/manoj-s2006/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/manoj-s2006/DSA/tree/master/3903-smallest-stable-index-i) |
@@ -225,6 +226,7 @@ regular
 | [3701-compute-alternating-sum](https://github.com/manoj-s2006/DSA/tree/master/3701-compute-alternating-sum) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/manoj-s2006/DSA/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/manoj-s2006/DSA/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-s2006/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/manoj-s2006/DSA/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/manoj-s2006/DSA/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/manoj-s2006/DSA/tree/master/3959-check-good-integer) |
@@ -422,6 +424,7 @@ regular
 | [3727-maximum-alternating-sum-of-squares](https://github.com/manoj-s2006/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manoj-s2006/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/manoj-s2006/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-s2006/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/manoj-s2006/DSA/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/manoj-s2006/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
@@ -509,6 +512,7 @@ regular
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/manoj-s2006/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/manoj-s2006/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manoj-s2006/DSA/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-s2006/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/manoj-s2006/DSA/tree/master/3934-smallest-unique-subarray) |
 | [3945-digit-frequency-score](https://github.com/manoj-s2006/DSA/tree/master/3945-digit-frequency-score) |
 ## Binary Search
